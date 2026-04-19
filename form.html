@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HTML Form Challenge</title>
+</head>
+
+<body>
+    <h1>User Registration Form</h1>
+    <form>
+        <label for="firstname">First Name:</label>
+        <input type="text" name="firstname" id="firstname" placeholder="Enter your first name"><br><br>
+        <label for="lastname">Last Name:</label>
+        <input type="text" name="lastname" id="lastname" placeholder="Enter your last name"><br><br>
+        <label for="password">Password:</label>
+        <input type="password" name="password" id="password" placeholder="Enter your password"><br><br>
+        <fieldset>
+            <legend>Gender</legend>
+            <input type="radio" name="gender" id="male" value="male">
+            <label for="male">Male</label><br>
+            <input type="radio" name="gender" id="female" value="female">
+            <label for="female">Female</label><br>
+            <input type="radio" name="gender" id="other" value="other">
+            <label for="other">Other</label><br>
+        </fieldset>
+        <fieldset>
+            <legend>Interest</legend>
+            <input type="checkbox" name="interest" id="sports" value="sports">
+            <label for="sports">Sports</label><br>
+            <input type="checkbox" name="interest" id="music" value="music">
+            <label for="music">Music</label><br>
+            <input type="checkbox" name="interest" id="travel" value="travel">
+            <label for="travel">Travel</label><br>
+        </fieldset><br>
+    </form>
+    <label for="country">Country:</label>
+    <select name="country" id="country">
+        <option value="USA">United States</option>
+        <option value="CAN">Canada</option>
+        <option value="MEX">Mexico</option>
+        <option value="india">India</option>
+    </select><br><br>
+
+    <label for="color">Preferred Color:</label>
+    <input type="color" name="color" id="color"><br><br>
+    <label for="profile-picture">Profile Picture:</label>
+    <input type="file" name="profile-picture" id="profile-picture" accept="image"><br><br>
+</body><label for="birthdate">Birth Date:</label>
+<input type="date" name="birthdate" id="birthdate"><br><br>
+<label for="website">Website:</label>
+<input type="url" name="website" id="website" placeholder="https://example.com"><br><br>
+<label for="search">Search:</label>
+<input type="search" name="search" id="search"><br><br>
+<button type="submit">Submit</button>
+
+</html>
